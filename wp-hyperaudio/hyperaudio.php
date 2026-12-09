@@ -107,7 +107,7 @@ function hyperaudio_shortcode_handler($atts, $transcript, $tag)
   }
   
   .hyperaudio-transcript .read {
-    color: #000;
+    color: #666;
   }
   
   .hyperaudio-transcript .unread {
@@ -316,7 +316,7 @@ function hyperaudio_player_shortcode_handler($atts, $transcript, $tag)
     }
     
     .hyperaudio-transcript .read {
-      color: #000;
+      color: #666;
     }
     
     .hyperaudio-transcript .unread {
