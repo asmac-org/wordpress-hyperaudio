@@ -220,7 +220,7 @@ class HyperaudioLite {
 
     this.autoscroll = autoscroll;
     this.scrollerContainer = this.transcript;
-    this.scrollerOffset = 0;
+    this.scrollerOffset = -160;
     this.scrollerDuration = 800;
     this.scrollerDelay = 0;
 
